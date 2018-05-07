@@ -1,2 +1,12 @@
+![Core Dumped](http://coredumped.es/wp-content/uploads/2017/10/CDTypo.png)
+Welcome to the RFID-Access wiki!
 
-![Core Dumped](https://i0.wp.com/coredumped.es/wp-content/uploads/2017/10/cropped-tipo.png?w=1200&ssl=1)
+This access system permits registered users to enter our room with a RFID tag.
+
+The electronic system basically consists in:
+* Raspberry Pi Zero W
+* RC522 RFID Reader
+* Electric strike lock
+
+The software is written in Python and uses the [MFRC522-python library developed by mxgxw](https://github.com/mxgxw/MFRC522-python).
+Yoy can see further details in this page.
