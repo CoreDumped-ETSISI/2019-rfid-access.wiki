@@ -9,4 +9,4 @@ The electronic system basically consists in:
 * Electric strike lock
 
 The software is written in Python and uses the [MFRC522-python library developed by mxgxw](https://github.com/mxgxw/MFRC522-python).
-Yoy can see further details in this page.
+You can see further details [here](https://github.com/CoreDumped-ETSISI/RFID-Access/wiki/Software-modules)
