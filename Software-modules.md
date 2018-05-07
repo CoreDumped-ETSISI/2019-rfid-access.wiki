@@ -1,7 +1,14 @@
 # Software modules
-This page compiles the essential information about the modules developed for this project
+This page compiles the essential information about the modules developed for this project.
+
+***
+
 ## admin_manager.py
-System administration menu
+System administration menu.
+
+Developed by @LordMascachapas.
+
+***
 
 ## google_api_connector.py
 In charge of the Google API connections.
@@ -27,6 +34,9 @@ Connects to the Google Spreadsheets API and appends the `log.json` content to th
 executes `save_log()`
 
 Developed by @nestoroa
+
+***
+
 ## reader.py
 
 Developed by @LordMascachapas
