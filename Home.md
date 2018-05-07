@@ -1,5 +1,5 @@
 ![Core Dumped](http://coredumped.es/wp-content/uploads/2017/10/CDTypo.png)
-Welcome to the RFID-Access wiki!
+# Welcome to the RFID-Access wiki!
 
 This access system permits registered users to enter our room with a RFID tag.
 
